@@ -7,6 +7,7 @@ dependencies:
   - pytest
   - gdal
   - laspy
+  - pandas==2.2.2
   - numpy
   - scipy
   - geojson
@@ -15,7 +16,7 @@ dependencies:
   - pyproj
   - pdal>=2.6
   - python-pdal>=3.2.1
-  - shapely>=2.0.3
+  - shapely==2.0.6
   - psycopg[binary]
   - python-dotenv
     # --------- hydra configs --------- #
